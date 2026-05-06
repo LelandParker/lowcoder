@@ -32,7 +32,7 @@
 			<dependency>
 				<groupId>org.pf4j</groupId>
 				<artifactId>pf4j</artifactId>
-				<version>3.11.0</version>
+				<version>3.14.1</version>
 			</dependency>
 
 			<dependency>
@@ -70,7 +70,7 @@
 			<dependency>
 				<groupId>org.eclipse.jgit</groupId>
 				<artifactId>org.eclipse.jgit</artifactId>
-				<version>6.9.0.202403050737-r</version>
+				<version>6.10.1.202505221210-r</version>
 			</dependency>
 
 			<dependency>
@@ -87,7 +87,7 @@
 			<dependency>
 				<groupId>com.google.guava</groupId>
 				<artifactId>guava</artifactId>
-				<version>33.1.0-jre</version>
+				<version>33.6.0-jre</version>
 			</dependency>
 
 			<dependency>
